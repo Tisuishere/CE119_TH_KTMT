@@ -1,0 +1,8 @@
+.data
+.text
+	bne $s3, $s4, else
+	add $s0, $s1, $s2
+	j next
+else:
+	sub $s0, $s1, $s2
+next:
